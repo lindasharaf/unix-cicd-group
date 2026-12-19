@@ -1,0 +1,15 @@
+{
+  "name": "restaurant-recommender",
+  "version": "1.0.0",
+  "description": "Simple restaurant recommendation system - UNIX Environment and Tools course project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node --check server.js && node --check recommend.js && node --check public/app.js",
+    "test": "node --test tests/recommend.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mysql2": "^3.11.0"
+  }
+}
