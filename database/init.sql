@@ -85,3 +85,7 @@ INSERT INTO word_synonyms (word, synonym) VALUES
 INSERT INTO restaurants (name, cuisine, city, price_range, rating, description) VALUES
   ('Zaatar Oven', 'bakery', 'Nablus', '$', 4.7, 'Fresh manakish with zaatar and cheese.'),
   ('Golden Bakery', 'bakery', 'Ramallah', '$', 4.3, 'Bread, pastries and morning manakish.');
+
+-- Added by Serene: one more Turkish restaurant
+INSERT INTO restaurants (name, cuisine, city, price_range, rating, description) VALUES
+  ('Anatolia House', 'turkish', 'Ramallah', '$$', 4.5, 'Kebab platters and fresh pide.');
